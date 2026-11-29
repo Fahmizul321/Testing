@@ -6,9 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    <form action="https://formsubmit.co/ilyaszul433@gmail.com" method="POST" enctype="multipart/form-data">
-    <input type="hidden" name="_next" value="https://fahmizul321.github.io/Testing/terimakasih.html">
-    <input type="hidden" name="_captcha" value="false">
+    <form action="https://api.web3forms.com/submit" method="POST">
+        <!-- Kunci akses email Anda -->
+        <input type="hidden" name="access_key" value="f89b8ed1-d721-4db0-bece-99bf4f23c2f6">
+        
+        <!-- Otomatis pindah ke halaman terimakasih.html setelah kirim -->
+        <input type="hidden" name="redirect" value="https:fahmizul//github.io/Testing/terimakasih.html">
 
     Nama <input type="text" id="Nama" name="Nama" required><br>
     Email <input type="email" id="Email" name="Email" required><br>
@@ -27,9 +30,7 @@
         <option value="Pengangguran">Pengangguran</option>
     </select><br>
 
-    <h4>tolong masukkan foto random anda</h4>
-    <input type="file" name="foto" accept="image/*"><br><br>
-    <input type="submit" value="kirim">
+   
     
 </form>
     
